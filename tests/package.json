@@ -1,0 +1,1 @@
+{ "name": "zentv-diagnostic-tests", "private": true, "scripts": { "test": "node nucleo.test.js && node es5.test.js" }, "devDependencies": { "acorn": "8" } }
